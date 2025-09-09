@@ -1,0 +1,7 @@
+playwright
+fastapi
+uvicorn[standard]
+python-dotenv
+google-cloud-storage
+pydantic
+httpx
